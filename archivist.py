@@ -77,7 +77,7 @@ def main(argv=None):
 
     lines = []
     if moved:
-        lines.append(f"Перемещено в архив (не менялись больше {MAX_AGE_MINUTES} мин): {', '.join(moved)}")
+        lines.append(f"Перенесено в архив (не менялись больше {MAX_AGE_MINUTES} мин): {', '.join(moved)}")
     if failed:
         lines.append(f"Не удалось перенести (возможно, файл открыт в другой программе): {', '.join(failed)}")
     write_report(folder.name, "\n".join(lines))
